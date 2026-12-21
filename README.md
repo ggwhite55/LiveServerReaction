@@ -9,13 +9,14 @@ I have no proof whether the FastDL actually works or not, but that's a story for
 ...
 ...
 
-<ins>**[UPDATE]** </ins>
+<ins>**[UPDATE]**</ins>
 
 That story gets to be told *NOW*!
 
 This GitHub repo is *technically outdated* and is **NOT** used by the game in any way to download my CSC files.
 
-This is because HTTPS websites cannot be FastDLs, only pure HTTP.
+This is because HTTPS websites cannot be FastDLs, only pure HTTP can.  
+*(I -suspect- this to be the truth but to know for sure will require a ton of trial-and-error tests that nobody has any patience to sit through)*
 
 ...
 
@@ -26,6 +27,7 @@ But since my website runs locally, I can see the access logs, and I now have con
 Listen Servers can utilize FastDLs and CSC, but it requires: 
 + SourceMod
 + the right plugins to create a custom downloadables string file
++ several ConVars set to a desired value
 + a HTTP website
 + and clients with CSC enabled.
 
@@ -38,7 +40,8 @@ In short, you're talking to a trailblazer here, buddy. Watch yo' tone...
 
 In case you are wondering, the GitHub repo and my WampServer website both host the exact same CSC files, so my GitHub is only outdated in-so-far as it is not used.
 
-**Its contents are NOT outdated though.**
+**Its contents are NOT outdated though.**  
+What is present in this GitHub repo is also present **AS IS** in my WampServer website.
 
 I cannot give you the link to my WampServer as technically to have the game recognize my FastDL I need to use its IP address; IP address which just so happens to be mine (since it's running on my computer).
 
